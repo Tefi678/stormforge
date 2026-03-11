@@ -1,0 +1,108 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - img "Auth bg" [ref=e6]
+    - link "Back to home" [ref=e7] [cursor=pointer]:
+      - /url: ""
+    - link [ref=e9] [cursor=pointer]:
+      - /url: ""
+      - img [ref=e10]
+    - generic [ref=e11]:
+      - textbox "Account email or login" [ref=e13]
+      - textbox "Your password" [ref=e15]
+      - iframe [ref=e20]:
+        - generic [ref=f5e2]:
+          - generic [ref=f5e3]:
+            - checkbox "I'm not a robot" [ref=f5e7]
+            - generic [ref=f5e11]: I'm not a robot
+            - generic [ref=f5e13]:
+              - text: reCAPTCHA is changing its terms of service.
+              - link "Take action." [ref=f5e14] [cursor=pointer]:
+                - /url: https://google.com/recaptcha/admin/migrate
+          - generic [ref=f5e15]:
+            - generic [ref=f5e18]: reCAPTCHA
+            - generic [ref=f5e19]:
+              - link "Privacy" [ref=f5e20] [cursor=pointer]:
+                - /url: https://www.google.com/intl/en/policies/privacy/
+              - text: "-"
+              - link "Terms" [ref=f5e21] [cursor=pointer]:
+                - /url: https://www.google.com/intl/en/policies/terms/
+      - button "Log in" [ref=e22] [cursor=pointer]
+    - generic [ref=e23]:
+      - link "Create new Stormforge account" [ref=e25] [cursor=pointer]:
+        - /url: "#"
+      - link "Can’t log in?" [ref=e27] [cursor=pointer]:
+        - /url: "#"
+  - navigation [ref=e28]:
+    - generic [ref=e31] [cursor=pointer]: 
+    - link "Stormforge Logo" [ref=e33] [cursor=pointer]:
+      - /url: http://stormforge.gg
+      - img "Stormforge Logo" [ref=e34]
+    - generic [ref=e35]:
+      - generic [ref=e36] [cursor=pointer]: Login
+      - generic [ref=e37] [cursor=pointer]: Register
+    - list [ref=e39]:
+      - listitem [ref=e40]:
+        - link "Shop" [ref=e41] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/shop
+      - listitem [ref=e42]:
+        - link "News" [ref=e43] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/news
+      - listitem [ref=e44]:
+        - link "Forum" [ref=e45] [cursor=pointer]:
+          - /url: https://forum.stormforge.gg
+      - listitem [ref=e46]:
+        - link "Logs" [ref=e47] [cursor=pointer]:
+          - /url: https://logs.stormforge.gg
+      - listitem [ref=e48]:
+        - link "How to play" [ref=e49] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/how-to-connect
+      - listitem [ref=e50]:
+        - link "FAQ" [ref=e51] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/faq
+  - contentinfo [ref=e52]:
+    - generic [ref=e57]:
+      - link "Discord" [ref=e58] [cursor=pointer]:
+        - /url: https://discord.gg/stormforge
+        - generic [ref=e59]: 
+      - link "Facebook" [ref=e60] [cursor=pointer]:
+        - /url: https://www.facebook.com/StormforgeOfficial
+        - generic [ref=e61]: 
+      - link "YouTube" [ref=e62] [cursor=pointer]:
+        - /url: https://www.youtube.com/c/StormforgeOfficial?sub_confirmation=1
+        - generic [ref=e63]: 
+      - link "Instagram" [ref=e64] [cursor=pointer]:
+        - /url: https://www.instagram.com/stormforge_official/
+        - generic [ref=e65]: 
+      - link "TikTok" [ref=e66] [cursor=pointer]:
+        - /url: https://www.tiktok.com/@stormforgeofficial
+        - generic [ref=e67]: 
+      - link "Twitter" [ref=e68] [cursor=pointer]:
+        - /url: https://twitter.com/stormforge_wow
+        - generic [ref=e69]: 
+    - generic [ref=e71]:
+      - generic [ref=e72]:
+        - img "Stormforge Logo" [ref=e73]
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - strong [ref=e76]: "661225"
+            - text: Players!
+          - generic [ref=e77]:
+            - strong [ref=e78]: "29434"
+            - text: Unique players (last 7 days)
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - link "Rules" [ref=e81] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/rules
+          - link "Terms of use" [ref=e82] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/terms-of-use
+          - link "Privacy policy" [ref=e83] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/privacy-policy
+          - link "Refund policy" [ref=e84] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/refund-policy
+          - link "FAQ" [ref=e85] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/faq
+        - generic [ref=e86]: Copyright © Stormforge™ 2026. All rights reserved.
+```

@@ -1,0 +1,203 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "Stormforge Logo" [ref=e6] [cursor=pointer]:
+          - /url: http://stormforge.gg
+          - img "Stormforge Logo" [ref=e7]
+        - generic [ref=e8]:
+          - link "How to play" [ref=e9] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/how-to-connect
+          - link "News" [ref=e10] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news
+          - link "Forum" [ref=e11] [cursor=pointer]:
+            - /url: https://forum.stormforge.gg
+          - link "Shop" [ref=e12] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/shop
+          - link "Logs" [ref=e13] [cursor=pointer]:
+            - /url: https://logs.stormforge.gg
+          - link "FAQ" [ref=e14] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/faq
+        - text: 
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - 'button "Region: NA / EU" [ref=e17] [cursor=pointer]':
+              - generic [ref=e18]: "Region:"
+              - generic [ref=e19]: NA / EU
+            - 'generic "Region: NA / EU" [ref=e20]':
+              - link "NA / EU" [ref=e21] [cursor=pointer]:
+                - /url: https://stormforge.gg
+                - generic [ref=e22]: NA / EU
+              - link "Asia" [ref=e23] [cursor=pointer]:
+                - /url: https://cn.stormforge.gg
+                - generic [ref=e24]: Asia
+          - generic [ref=e25]:
+            - button "English" [ref=e26] [cursor=pointer]:
+              - img "English" [ref=e28]
+            - generic "English" [ref=e29]:
+              - link "English English" [ref=e30] [cursor=pointer]:
+                - /url: http://stormforge.gg/en/news
+                - img "English" [ref=e32]
+                - generic [ref=e33]: English
+              - link "Polski Polski" [ref=e34] [cursor=pointer]:
+                - /url: http://stormforge.gg/pl/news
+                - img "Polski" [ref=e36]
+                - generic [ref=e37]: Polski
+              - link "中文 中文" [ref=e38] [cursor=pointer]:
+                - /url: http://stormforge.gg/cn/news
+                - img "中文" [ref=e40]
+                - generic [ref=e41]: 中文
+              - link "Русский Русский" [ref=e42] [cursor=pointer]:
+                - /url: http://stormforge.gg/ru/news
+                - img "Русский" [ref=e44]
+                - generic [ref=e45]: Русский
+          - generic [ref=e46] [cursor=pointer]: Login
+          - generic [ref=e47] [cursor=pointer]: Register
+    - generic [ref=e48]:
+      - heading "News" [level=1] [ref=e50]
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - link "Frostmourne Hungers - Stormforge × Whitemane Collaboration" [ref=e55] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news/171/frostmourne-hungers-stormforge-whitemane-collaboration
+          - generic [ref=e56]: Published 6 months ago
+          - link "Frostmourne Hungers - Stormforge × Whitemane Collaboration" [ref=e58] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news/171/frostmourne-hungers-stormforge-whitemane-collaboration
+            - img "Frostmourne Hungers - Stormforge × Whitemane Collaboration" [ref=e59]
+          - generic [ref=e60]:
+            - generic [ref=e61]: Frostmourne will launch on October 3, 2025, running on the Wrath of the Lich King expansion. The realm is configured as Normal (PvE), offering a smoother and more relaxed gameplay environment compared to traditional PvP servers. Leveling is faster thanks to an x5 experience rate, giving players the chance to progress quickly while still preserving the authentic feel of WotLK content.
+            - link "Read more" [ref=e62] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/news/171/frostmourne-hungers-stormforge-whitemane-collaboration
+              - text: Read more
+              - generic [ref=e63]: 
+        - generic [ref=e64]:
+          - link "Patch 5.3, Escalation and Arsenal" [ref=e65] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news/168/patch-53-escalation-and-arsenal
+          - generic [ref=e66]: Published 7 months ago
+          - link "Patch 5.3, Escalation and Arsenal" [ref=e68] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news/168/patch-53-escalation-and-arsenal
+            - img "Patch 5.3, Escalation and Arsenal" [ref=e69]
+          - generic [ref=e70]:
+            - generic [ref=e71]: Conflict in Pandaria between the Horde and the Alliance escalates further! The Darkspear Rebellion rises against Hellscream’s tyranny!
+            - link "Read more" [ref=e72] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/news/168/patch-53-escalation-and-arsenal
+              - text: Read more
+              - generic [ref=e73]: 
+        - generic [ref=e74]:
+          - link "Children’s Day Celebration Begins!" [ref=e75] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news/165/childrens-day-celebration-begins
+          - generic [ref=e76]: Published 9 months ago
+          - link "Children’s Day Celebration Begins!" [ref=e78] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news/165/childrens-day-celebration-begins
+            - img "Children’s Day Celebration Begins!" [ref=e79]
+          - generic [ref=e80]:
+            - generic [ref=e81]: It’s that time of year again—when the skies sparkle with joy, toys tumble across tavern floors, and even the grumpiest Tauren cracks a smile. Children’s Day is here, and Stormforge is pulling out all the stops to make this week full of fun, wonder, and loot!
+            - link "Read more" [ref=e82] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/news/165/childrens-day-celebration-begins
+              - text: Read more
+              - generic [ref=e83]: 
+        - generic [ref=e84]:
+          - 'link "Patch 5.2: Throne of Thunder is coming" [ref=e85] [cursor=pointer]':
+            - /url: http://stormforge.gg/en/news/162/patch-52-throne-of-thunder-is-coming
+          - generic [ref=e86]: Published 10 months ago
+          - 'link "Patch 5.2: Throne of Thunder is coming" [ref=e88] [cursor=pointer]':
+            - /url: http://stormforge.gg/en/news/162/patch-52-throne-of-thunder-is-coming
+            - 'img "Patch 5.2: Throne of Thunder is coming" [ref=e89]'
+          - generic [ref=e90]:
+            - generic [ref=e91]: It's time to vanquish the Emperor and bring peace to the everlasting war with Mogu.
+            - link "Read more" [ref=e92] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/news/162/patch-52-throne-of-thunder-is-coming
+              - text: Read more
+              - generic [ref=e93]: 
+        - generic [ref=e94]:
+          - link "Noblegarden Time!" [ref=e95] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news/159/noblegarden-time
+          - generic [ref=e96]: Published 10 months ago
+          - link "Noblegarden Time!" [ref=e98] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news/159/noblegarden-time
+            - img "Noblegarden Time!" [ref=e99]
+          - generic [ref=e100]:
+            - generic [ref=e101]: Spring has sprung, and so has the spirit of Noblegarden! Prepare for a blooming good time because the experience event is here!
+            - link "Read more" [ref=e102] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/news/159/noblegarden-time
+              - text: Read more
+              - generic [ref=e103]: 
+      - link "Previous" [ref=e108] [cursor=pointer]:
+        - /url: http://stormforge.gg/en/news/list/1
+    - navigation [ref=e109]:
+      - generic [ref=e112] [cursor=pointer]: 
+      - link "Stormforge Logo" [ref=e114] [cursor=pointer]:
+        - /url: http://stormforge.gg
+        - img "Stormforge Logo" [ref=e115]
+      - generic [ref=e116]:
+        - generic [ref=e117] [cursor=pointer]: Login
+        - generic [ref=e118] [cursor=pointer]: Register
+      - list [ref=e120]:
+        - listitem [ref=e121]:
+          - link "Shop" [ref=e122] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/shop
+        - listitem [ref=e123]:
+          - link "News" [ref=e124] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news
+        - listitem [ref=e125]:
+          - link "Forum" [ref=e126] [cursor=pointer]:
+            - /url: https://forum.stormforge.gg
+        - listitem [ref=e127]:
+          - link "Logs" [ref=e128] [cursor=pointer]:
+            - /url: https://logs.stormforge.gg
+        - listitem [ref=e129]:
+          - link "How to play" [ref=e130] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/how-to-connect
+        - listitem [ref=e131]:
+          - link "FAQ" [ref=e132] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/faq
+    - contentinfo [ref=e133]:
+      - generic [ref=e138]:
+        - link "Discord" [ref=e139] [cursor=pointer]:
+          - /url: https://discord.gg/stormforge
+          - generic [ref=e140]: 
+        - link "Facebook" [ref=e141] [cursor=pointer]:
+          - /url: https://www.facebook.com/StormforgeOfficial
+          - generic [ref=e142]: 
+        - link "YouTube" [ref=e143] [cursor=pointer]:
+          - /url: https://www.youtube.com/c/StormforgeOfficial?sub_confirmation=1
+          - generic [ref=e144]: 
+        - link "Instagram" [ref=e145] [cursor=pointer]:
+          - /url: https://www.instagram.com/stormforge_official/
+          - generic [ref=e146]: 
+        - link "TikTok" [ref=e147] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@stormforgeofficial
+          - generic [ref=e148]: 
+        - link "Twitter" [ref=e149] [cursor=pointer]:
+          - /url: https://twitter.com/stormforge_wow
+          - generic [ref=e150]: 
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - img "Stormforge Logo" [ref=e154]
+          - generic [ref=e155]:
+            - generic [ref=e156]:
+              - strong [ref=e157]: "661226"
+              - text: Players!
+            - generic [ref=e158]:
+              - strong [ref=e159]: "29433"
+              - text: Unique players (last 7 days)
+        - generic [ref=e160]:
+          - generic [ref=e161]:
+            - link "Rules" [ref=e162] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/rules
+            - link "Terms of use" [ref=e163] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/terms-of-use
+            - link "Privacy policy" [ref=e164] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/privacy-policy
+            - link "Refund policy" [ref=e165] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/refund-policy
+            - link "FAQ" [ref=e166] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/faq
+          - generic [ref=e167]: Copyright © Stormforge™ 2026. All rights reserved.
+  - iframe [ref=e168]:
+    - button "Support" [ref=f4e4] [cursor=pointer]:
+      - img [ref=f4e6]
+      - generic [ref=f4e13]: Support
+```

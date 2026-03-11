@@ -1,0 +1,470 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "Stormforge Logo" [ref=e6] [cursor=pointer]:
+          - /url: http://stormforge.gg
+          - img "Stormforge Logo" [ref=e7]
+        - generic [ref=e8]:
+          - link "How to play" [ref=e9] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/how-to-connect
+          - link "News" [ref=e10] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news
+          - link "Forum" [ref=e11] [cursor=pointer]:
+            - /url: https://forum.stormforge.gg
+          - link "Shop" [ref=e12] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/shop
+          - link "Logs" [ref=e13] [cursor=pointer]:
+            - /url: https://logs.stormforge.gg
+          - link "FAQ" [ref=e14] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/faq
+        - text: 
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - 'button "Region: NA / EU" [ref=e17] [cursor=pointer]':
+              - generic [ref=e18]: "Region:"
+              - generic [ref=e19]: NA / EU
+            - 'generic "Region: NA / EU" [ref=e20]':
+              - link "NA / EU" [ref=e21] [cursor=pointer]:
+                - /url: https://stormforge.gg
+                - generic [ref=e22]: NA / EU
+              - link "Asia" [ref=e23] [cursor=pointer]:
+                - /url: https://cn.stormforge.gg
+                - generic [ref=e24]: Asia
+          - generic [ref=e25]:
+            - button "English" [ref=e26] [cursor=pointer]:
+              - img "English" [ref=e28]
+            - generic "English" [ref=e29]:
+              - link "English English" [ref=e30] [cursor=pointer]:
+                - /url: http://stormforge.gg/en
+                - img "English" [ref=e32]
+                - generic [ref=e33]: English
+              - link "Polski Polski" [ref=e34] [cursor=pointer]:
+                - /url: http://stormforge.gg/pl
+                - img "Polski" [ref=e36]
+                - generic [ref=e37]: Polski
+              - link "中文 中文" [ref=e38] [cursor=pointer]:
+                - /url: http://stormforge.gg/cn
+                - img "中文" [ref=e40]
+                - generic [ref=e41]: 中文
+              - link "Русский Русский" [ref=e42] [cursor=pointer]:
+                - /url: http://stormforge.gg/ru
+                - img "Русский" [ref=e44]
+                - generic [ref=e45]: Русский
+          - generic [ref=e46] [cursor=pointer]: Login
+          - generic [ref=e47] [cursor=pointer]: Register
+    - generic [ref=e48]:
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - generic [ref=e57]: Join and create your own story
+            - heading "Join and create your own story" [level=1] [ref=e58]
+          - generic [ref=e59]: Relive wonders of Azeroth, explore lands covered in mists, fog, snow and rain, carve your path with blood of your enemies and defeat powers seeking to break the balance.
+          - generic [ref=e60]:
+            - generic [ref=e61] [cursor=pointer]: Create account
+            - link "How to play" [ref=e62] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/how-to-connect
+          - generic [ref=e63]:
+            - link [ref=e64] [cursor=pointer]:
+              - /url: https://discord.gg/stormforge
+              - generic [ref=e65]: 
+            - link [ref=e66] [cursor=pointer]:
+              - /url: https://www.facebook.com/StormforgeOfficial
+              - generic [ref=e67]: 
+            - link [ref=e68] [cursor=pointer]:
+              - /url: https://www.youtube.com/c/StormforgeOfficial?sub_confirmation=1
+              - generic [ref=e69]: 
+            - link [ref=e70] [cursor=pointer]:
+              - /url: https://www.instagram.com/stormforge_official/
+              - generic [ref=e71]: 
+            - link [ref=e72] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@stormforgeofficial
+              - generic [ref=e73]: 
+            - link [ref=e74] [cursor=pointer]:
+              - /url: https://twitter.com/stormforge_wow
+              - generic [ref=e75]: 
+        - generic [ref=e76]:
+          - link "Frostmourne Online 15h 28m 1822 online 46% 54%" [ref=e77] [cursor=pointer]:
+            - /url: https://frostmourne.stormforge.gg/
+            - generic [ref=e78]:
+              - generic [ref=e80]: Frostmourne
+              - generic [ref=e81]:
+                - generic [ref=e82]: Online
+                - generic [ref=e83]: 15h 28m
+            - generic [ref=e84]:
+              - generic [ref=e85]: "1822"
+              - generic [ref=e86]: online
+            - generic [ref=e87]:
+              - generic [ref=e88]: 46%
+              - generic [ref=e89]: 54%
+          - link "Sheilun Online 6d 18h 1058 online 46% 0% 54%" [ref=e90] [cursor=pointer]:
+            - /url: https://sheilun.gg
+            - generic [ref=e91]:
+              - generic [ref=e93]: Sheilun
+              - generic [ref=e94]:
+                - generic [ref=e95]: Online
+                - generic [ref=e96]: 6d 18h
+            - generic [ref=e97]:
+              - generic [ref=e98]: "1058"
+              - generic [ref=e99]: online
+            - generic [ref=e100]:
+              - generic [ref=e101]: 46%
+              - generic [ref=e102]: 0%
+              - generic [ref=e103]: 54%
+          - link "Netherwing Online 14d 0h 219 online 46% 54%" [ref=e104] [cursor=pointer]:
+            - /url: https://netherwing.gg
+            - generic [ref=e105]:
+              - generic [ref=e107]: Netherwing
+              - generic [ref=e108]:
+                - generic [ref=e109]: Online
+                - generic [ref=e110]: 14d 0h
+            - generic [ref=e111]:
+              - generic [ref=e112]: "219"
+              - generic [ref=e113]: online
+            - generic [ref=e114]:
+              - generic [ref=e115]: 46%
+              - generic [ref=e116]: 54%
+          - generic [ref=e118]:
+            - text: "Progress finished:"
+            - generic [ref=e119]: Mistblade , Outland
+      - generic [ref=e121]:
+        - link "6 months ago Frostmourne Hungers - Stormforge × Whitemane Collaboration" [ref=e122] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/news/171/frostmourne-hungers-stormforge-whitemane-collaboration
+          - generic [ref=e123]: 6 months ago
+          - generic [ref=e124]: Frostmourne Hungers - Stormforge × Whitemane Collaboration
+        - link "7 months ago Patch 5.3, Escalation and Arsenal" [ref=e125] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/news/168/patch-53-escalation-and-arsenal
+          - generic [ref=e126]: 7 months ago
+          - generic [ref=e127]: Patch 5.3, Escalation and Arsenal
+        - link "9 months ago Children’s Day Celebration Begins!" [ref=e128] [cursor=pointer]:
+          - /url: http://stormforge.gg/en/news/165/childrens-day-celebration-begins
+          - generic [ref=e129]: 9 months ago
+          - generic [ref=e130]: Children’s Day Celebration Begins!
+        - 'link "10 months ago Patch 5.2: Throne of Thunder is coming" [ref=e131] [cursor=pointer]':
+          - /url: http://stormforge.gg/en/news/162/patch-52-throne-of-thunder-is-coming
+          - generic [ref=e132]: 10 months ago
+          - generic [ref=e133]: "Patch 5.2: Throne of Thunder is coming"
+      - generic [ref=e134]:
+        - generic [ref=e135]:
+          - generic [ref=e136] [cursor=pointer]:
+            - img "realm icon" [ref=e137]
+            - generic [ref=e138]: Frostmourne
+          - generic [ref=e139] [cursor=pointer]:
+            - img "realm icon" [ref=e140]
+            - generic [ref=e141]: Netherwing
+          - generic [ref=e142] [cursor=pointer]:
+            - img "realm icon" [ref=e143]
+            - generic [ref=e144]: Sheilun
+        - generic [ref=e145]:
+          - generic [ref=e146]:
+            - generic [ref=e147]: Hall of Fame
+            - generic [ref=e148]: Deep dive into battlefield and prove your strength against other players.
+            - link "Leaderboard (Stormforge Logs)" [ref=e150] [cursor=pointer]:
+              - /url: https://logs.stormforge.gg
+          - generic [ref=e152]:
+            - generic [ref=e153]:
+              - generic [ref=e154]:
+                - generic [ref=e155] [cursor=pointer]: 2v2
+                - generic [ref=e156] [cursor=pointer]: 3v3
+              - generic [ref=e158]:
+                - generic [ref=e159]:
+                  - link "Faction icon Seroya Seroya 2295 Rating" [ref=e160] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/seroya
+                    - img "Faction icon" [ref=e162]
+                    - link "Seroya" [ref=e164]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/Seroya
+                    - generic [ref=e165]: Seroya
+                    - generic [ref=e166]: 2295 Rating
+                  - link "Faction icon Relapsed Relapsed 2166 Rating" [ref=e167] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/relapsed
+                    - img "Faction icon" [ref=e169]
+                    - link "Relapsed" [ref=e171]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/Relapsed
+                    - generic [ref=e172]: Relapsed
+                    - generic [ref=e173]: 2166 Rating
+                  - link "Faction icon Panky Panky 1936 Rating" [ref=e174] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/panky
+                    - img "Faction icon" [ref=e176]
+                    - link "Panky" [ref=e178]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/Panky
+                    - generic [ref=e179]: Panky
+                    - generic [ref=e180]: 1936 Rating
+                - generic [ref=e181]:
+                  - link "Faction icon Seroya Seroya 2063 Rating" [ref=e182] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/seroya
+                    - img "Faction icon" [ref=e184]
+                    - link "Seroya" [ref=e186]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/Seroya
+                    - generic [ref=e187]: Seroya
+                    - generic [ref=e188]: 2063 Rating
+                  - link "Faction icon Relapsed Relapsed 1873 Rating" [ref=e189] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/relapsed
+                    - img "Faction icon" [ref=e191]
+                    - link "Relapsed" [ref=e193]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/Relapsed
+                    - generic [ref=e194]: Relapsed
+                    - generic [ref=e195]: 1873 Rating
+                  - link "Faction icon Captn Captn 1850 Rating" [ref=e196] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/captn
+                    - img "Faction icon" [ref=e198]
+                    - link "Captn" [ref=e200]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/frostmourne/Captn
+                    - generic [ref=e201]: Captn
+                    - generic [ref=e202]: 1850 Rating
+            - generic [ref=e203]:
+              - generic [ref=e204]:
+                - generic [ref=e205] [cursor=pointer]: 2v2
+                - generic [ref=e206] [cursor=pointer]: 3v3
+              - generic [ref=e208]:
+                - generic [ref=e209]:
+                  - link "Faction icon Bublegumq Bublegumq 2756 Rating" [ref=e210] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/team/netherwing//2v2
+                    - img "Faction icon" [ref=e212]
+                    - link "Bublegumq" [ref=e214]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/netherwing/Bublegumq
+                    - generic [ref=e215]: Bublegumq
+                    - generic [ref=e216]: 2756 Rating
+                  - link "Faction icon Yourdaemon Yourdaemon 2743 Rating" [ref=e217] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/team/netherwing//2v2
+                    - img "Faction icon" [ref=e219]
+                    - link "Yourdaemon" [ref=e221]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/netherwing/Yourdaemon
+                    - generic [ref=e222]: Yourdaemon
+                    - generic [ref=e223]: 2743 Rating
+                  - link "Faction icon Drizzy Drizzy 2724 Rating" [ref=e224] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/team/netherwing//2v2
+                    - img "Faction icon" [ref=e226]
+                    - link "Drizzy" [ref=e228]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/netherwing/Drizzy
+                    - generic [ref=e229]: Drizzy
+                    - generic [ref=e230]: 2724 Rating
+                - generic [ref=e231]:
+                  - link "Faction icon Laner Laner 2693 Rating" [ref=e232] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/team/netherwing//3v3
+                    - img "Faction icon" [ref=e234]
+                    - link "Laner" [ref=e236]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/netherwing/Laner
+                    - generic [ref=e237]: Laner
+                    - generic [ref=e238]: 2693 Rating
+                  - link "Faction icon Bigdikus Bigdikus 2498 Rating" [ref=e239] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/team/netherwing//3v3
+                    - img "Faction icon" [ref=e241]
+                    - link "Bigdikus" [ref=e243]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/netherwing/Bigdikus
+                    - generic [ref=e244]: Bigdikus
+                    - generic [ref=e245]: 2498 Rating
+                  - link "Faction icon Iro Iro 2497 Rating" [ref=e246] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/team/netherwing//3v3
+                    - img "Faction icon" [ref=e248]
+                    - link "Iro" [ref=e250]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/netherwing/Iro
+                    - generic [ref=e251]: Iro
+                    - generic [ref=e252]: 2497 Rating
+            - generic [ref=e253]:
+              - generic [ref=e254]:
+                - generic [ref=e255] [cursor=pointer]: 2v2
+                - generic [ref=e256] [cursor=pointer]: 3v3
+                - generic [ref=e257] [cursor=pointer]: Rated Battleground
+              - generic [ref=e259]:
+                - generic [ref=e260]:
+                  - link "Faction icon Maija Maija 2800 Rating" [ref=e261] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/sheilun/maija
+                    - img "Faction icon" [ref=e263]
+                    - link "Maija" [ref=e265]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/sheilun/Maija
+                    - generic [ref=e266]: Maija
+                    - generic [ref=e267]: 2800 Rating
+                  - link "Faction icon Tytto Tytto 2792 Rating" [ref=e268] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/sheilun/tytto
+                    - img "Faction icon" [ref=e270]
+                    - link "Tytto" [ref=e272]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/sheilun/Tytto
+                    - generic [ref=e273]: Tytto
+                    - generic [ref=e274]: 2792 Rating
+                  - link "Faction icon Uxexicuq Uxexicuq 2763 Rating" [ref=e275] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/sheilun/uxexicuq
+                    - img "Faction icon" [ref=e277]
+                    - link "Uxexicuq" [ref=e279]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/sheilun/Uxexicuq
+                    - generic [ref=e280]: Uxexicuq
+                    - generic [ref=e281]: 2763 Rating
+                - generic [ref=e282]:
+                  - link "Faction icon Kaleidoscope Kaleidoscope 1976 Rating" [ref=e283] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/sheilun/kaleidoscope
+                    - img "Faction icon" [ref=e285]
+                    - link "Kaleidoscope" [ref=e287]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/sheilun/Kaleidoscope
+                    - generic [ref=e288]: Kaleidoscope
+                    - generic [ref=e289]: 1976 Rating
+                  - link "Faction icon Featfull Featfull 1951 Rating" [ref=e290] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/sheilun/featfull
+                    - img "Faction icon" [ref=e292]
+                    - link "Featfull" [ref=e294]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/sheilun/Featfull
+                    - generic [ref=e295]: Featfull
+                    - generic [ref=e296]: 1951 Rating
+                  - link "Faction icon Krkrkrkrkrkr Krkrkrkrkrkr 1860 Rating" [ref=e297] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/sheilun/krkrkrkrkrkr
+                    - img "Faction icon" [ref=e299]
+                    - link "Krkrkrkrkrkr" [ref=e301]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/sheilun/Krkrkrkrkrkr
+                    - generic [ref=e302]: Krkrkrkrkrkr
+                    - generic [ref=e303]: 1860 Rating
+                - generic [ref=e304]:
+                  - link "Faction icon After After 1323 Rating" [ref=e305] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/sheilun/after
+                    - img "Faction icon" [ref=e307]
+                    - link "After" [ref=e309]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/sheilun/After
+                    - generic [ref=e310]: After
+                    - generic [ref=e311]: 1323 Rating
+                  - link "Faction icon Teric Teric 1323 Rating" [ref=e312] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/sheilun/teric
+                    - img "Faction icon" [ref=e314]
+                    - link "Teric" [ref=e316]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/sheilun/Teric
+                    - generic [ref=e317]: Teric
+                    - generic [ref=e318]: 1323 Rating
+                  - link "Faction icon Wolt Wolt 1323 Rating" [ref=e319] [cursor=pointer]:
+                    - /url: https://logs.stormforge.gg/stormforge/character/sheilun/wolt
+                    - img "Faction icon" [ref=e321]
+                    - link "Wolt" [ref=e323]:
+                      - /url: https://logs.stormforge.gg/stormforge/character/sheilun/Wolt
+                    - generic [ref=e324]: Wolt
+                    - generic [ref=e325]: 1323 Rating
+      - generic [ref=e330]:
+        - generic [ref=e331]:
+          - generic [ref=e332]: Join the Community!
+          - generic [ref=e333]: Join our Discord, share your story and suggestions - discuss raid tactics, look for arena and dungeons mates!
+        - generic [ref=e335]:
+          - generic [ref=e336]:
+            - generic [ref=e338]: 
+            - generic [ref=e339]: Discord server
+            - link "Join Discord" [ref=e341] [cursor=pointer]:
+              - /url: https://discord.gg/stormforge
+          - generic [ref=e342]:
+            - generic [ref=e343]: Official Forum
+            - link "Forum" [ref=e345] [cursor=pointer]:
+              - /url: https://forum.stormforge.gg/
+          - generic [ref=e346]:
+            - generic [ref=e347]: How to Play?
+            - link "Connection Guide" [ref=e349] [cursor=pointer]:
+              - /url: /how-to-connect
+    - navigation [ref=e351]:
+      - generic [ref=e354] [cursor=pointer]: 
+      - link "Stormforge Logo" [ref=e356] [cursor=pointer]:
+        - /url: http://stormforge.gg
+        - img "Stormforge Logo" [ref=e357]
+      - generic [ref=e358]:
+        - generic [ref=e359] [cursor=pointer]: Login
+        - generic [ref=e360] [cursor=pointer]: Register
+      - list [ref=e362]:
+        - listitem [ref=e363]:
+          - link "Shop" [ref=e364] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/shop
+        - listitem [ref=e365]:
+          - link "News" [ref=e366] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/news
+        - listitem [ref=e367]:
+          - link "Forum" [ref=e368] [cursor=pointer]:
+            - /url: https://forum.stormforge.gg
+        - listitem [ref=e369]:
+          - link "Logs" [ref=e370] [cursor=pointer]:
+            - /url: https://logs.stormforge.gg
+        - listitem [ref=e371]:
+          - link "How to play" [ref=e372] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/how-to-connect
+        - listitem [ref=e373]:
+          - link "FAQ" [ref=e374] [cursor=pointer]:
+            - /url: http://stormforge.gg/en/faq
+    - contentinfo [ref=e375]:
+      - generic [ref=e380]:
+        - link "Discord" [ref=e381] [cursor=pointer]:
+          - /url: https://discord.gg/stormforge
+          - generic [ref=e382]: 
+        - link "Facebook" [ref=e383] [cursor=pointer]:
+          - /url: https://www.facebook.com/StormforgeOfficial
+          - generic [ref=e384]: 
+        - link "YouTube" [ref=e385] [cursor=pointer]:
+          - /url: https://www.youtube.com/c/StormforgeOfficial?sub_confirmation=1
+          - generic [ref=e386]: 
+        - link "Instagram" [ref=e387] [cursor=pointer]:
+          - /url: https://www.instagram.com/stormforge_official/
+          - generic [ref=e388]: 
+        - link "TikTok" [ref=e389] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@stormforgeofficial
+          - generic [ref=e390]: 
+        - link "Twitter" [ref=e391] [cursor=pointer]:
+          - /url: https://twitter.com/stormforge_wow
+          - generic [ref=e392]: 
+      - generic [ref=e394]:
+        - generic [ref=e395]:
+          - img "Stormforge Logo" [ref=e396]
+          - generic [ref=e397]:
+            - generic [ref=e398]:
+              - strong [ref=e399]: "661224"
+              - text: Players!
+            - generic [ref=e400]:
+              - strong [ref=e401]: "29435"
+              - text: Unique players (last 7 days)
+        - generic [ref=e402]:
+          - generic [ref=e403]:
+            - link "Rules" [ref=e404] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/rules
+            - link "Terms of use" [ref=e405] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/terms-of-use
+            - link "Privacy policy" [ref=e406] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/privacy-policy
+            - link "Refund policy" [ref=e407] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/refund-policy
+            - link "FAQ" [ref=e408] [cursor=pointer]:
+              - /url: http://stormforge.gg/en/faq
+          - generic [ref=e409]: Copyright © Stormforge™ 2026. All rights reserved.
+  - iframe [ref=e410]:
+    - button "Support" [ref=f4e4] [cursor=pointer]:
+      - img [ref=f4e6]
+      - generic [ref=f4e13]: Support
+  - dialog [ref=e411]:
+    - generic [active] [ref=e412]:
+      - banner [ref=e413]:
+        - heading [level=5]
+        - button "Close" [ref=e414] [cursor=pointer]: ×
+      - generic [ref=e415]:
+        - heading "Login" [level=4] [ref=e418]
+        - paragraph [ref=e421]: Sign in to your account Stormforge.gg
+        - generic [ref=e424]:
+          - generic [ref=e425]:
+            - generic [ref=e426]: Account
+            - textbox [ref=e427]
+          - generic [ref=e428]:
+            - generic [ref=e429]:
+              - generic [ref=e430]: Password
+              - link "Lost password?" [ref=e431] [cursor=pointer]:
+                - /url: http://stormforge.gg/en/account/recovery#restore-password
+            - textbox [ref=e432]
+          - iframe [ref=e438]:
+            - generic [ref=f8e2]:
+              - generic [ref=f8e3]:
+                - checkbox "I'm not a robot" [ref=f8e7]
+                - generic [ref=f8e11]: I'm not a robot
+                - generic [ref=f8e13]:
+                  - text: reCAPTCHA is changing its terms of service.
+                  - link "Take action." [ref=f8e14] [cursor=pointer]:
+                    - /url: https://google.com/recaptcha/admin/migrate
+              - generic [ref=f8e15]:
+                - generic [ref=f8e18]: reCAPTCHA
+                - generic [ref=f8e19]:
+                  - link "Privacy" [ref=f8e20] [cursor=pointer]:
+                    - /url: https://www.google.com/intl/en/policies/privacy/
+                  - text: "-"
+                  - link "Terms" [ref=f8e21] [cursor=pointer]:
+                    - /url: https://www.google.com/intl/en/policies/terms/
+          - generic [ref=e440]:
+            - checkbox "Remember me." [ref=e441]
+            - generic [ref=e442]: Remember me.
+          - button "Log in" [ref=e444] [cursor=pointer]
+          - generic [ref=e445]: Need register? Create account
+```
